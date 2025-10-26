@@ -1,0 +1,150 @@
+*{
+
+} 
+
+.navbar{
+    /* height: 80px; */
+    background-color: transparent;
+    margin: 30px;
+
+}
+.navbar-brand .nav-logo{
+    text-decoration: dashed;
+    font-weight: 500;
+    color: #009970;
+    font-size: 24px;
+    transition: 3s color;
+}
+.login-button,
+.signup-button,
+
+.nav-logo
+{
+    background-color: #009970;
+    color: white;
+    font-size: 14px;
+    padding: 8px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: 0.3s background-color;
+
+
+}
+.login-button :hover,
+.signup-button:hover
+{
+    background-color: #00b383;
+}
+.navbar-toggler{
+    border: none;
+    font-size: 1.25rem;
+}
+.navbar-toggler:focus,
+.btn-close:focus{
+    box-shadow: none;
+    outline: none;
+}
+.nav-link{
+    color: #666777;
+    font-weight: 500;
+    position: relative;
+}
+.nav-link:hover,
+.nav-link:active{
+    color: #000;
+}
+/* @media(min-width:991px){ */
+
+    
+    .nav-link::before{
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 0;
+        height: 2px;
+        background-color:#009970 ;
+        visibility: hidden;
+        transition: 0.3s ease-in-out;
+    }
+    .nav-link:hover::before,
+    .nav-link:active::before
+    {
+        width: 100%;
+        visibility: visible;
+    }
+.hero-section{
+    background :url('https://cdn.pixabay.com/photo/2019/06/06/22/50/sea-4257204_1280.jpg') ;
+    background-size: cover;
+    width: 100%;
+}    
+.hero-section::before{
+    background-color: rgba(0, 0, 0, 0.006);
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+
+
+}
+
+/* .hero-section .main{
+    width: 100vh;
+    z-index: 1; 
+    position: absolute;
+
+}
+.hero-section {
+    position: relative;
+  }
+  
+  .hero-section img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    z-index: -1; /* Ensure the image is behind the text */
+  */
+  
+.main h1{
+    font-size: 4rem;
+    font-weight: 700;
+    font-family: "";
+}
+
+    
+/* .hero-section {
+    position: relative;
+  }
+  
+  .hero-section img {
+    position: absolute;
+    top: ;
+    left: 0;
+    width: 100%;
+    height: auto;
+    z-index: -1; /* Ensure the image is behind the text */
+  
+  
+  .hero-section .text-white {
+    position: relative;
+  } */
+  
+  .hero-section {
+    position: relative;
+    height: 100vh; /* Ensure hero section takes up the full viewport height */
+  }
+  
+  .hero-section img {
+    position: absolute;
+    top: 0 15;
+    left: 0;
+    width: 100%;
+    height: auto;
+     /* Ensure the image is behind the text */
+  }
+  
